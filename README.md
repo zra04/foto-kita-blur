@@ -1,38 +1,59 @@
+Berikut README kamu yang sudah dirapikan dan penjelasannya dibuat **pakai bahasa Indonesia semua**:
+
+---
+
 # ✌️ Peace Blur Detector
 
-A simple Computer Vision project that automatically blurs your webcam when a peace sign (✌️) is detected.
+Project Computer Vision sederhana yang secara otomatis akan memberikan efek blur pada webcam ketika terdeteksi gesture tangan **peace sign (✌️)**.
 
-Built using Python, OpenCV, and MediaPipe.
+Project ini dikembangkan dan dikustomisasi oleh **Ezz** menggunakan Python, OpenCV, dan MediaPipe.
 
-## Features
+## Fitur
 
-* Real-time webcam detection
-* Peace sign recognition
-* Automatic full-screen blur effect
-* Lightweight and beginner-friendly project
+* Deteksi webcam secara real-time
+* Pengenalan gesture peace sign
+* Efek blur otomatis pada layar webcam
+* Ringan dan sederhana
+* Cocok untuk pemula yang belajar Computer Vision
 
-## Installation
+## Requirements
 
-Clone this repository:
+* Python 3.13
+* OpenCV
+* MediaPipe
+
+## Instalasi
+
+Clone repository ini:
 
 ```bash
-git clone https://github.com/claramiadevira/foto-kita-blur.git
-cd peace-blur-detector
+git clone https://github.com/zra04/foto-kita-blur.git
+cd REPOSITORY
 ```
 
-Install dependencies:
+Install dependency yang dibutuhkan:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Run
+## Menjalankan Program
+
+Jalankan aplikasi dengan perintah:
 
 ```bash
 python blur.py
 ```
 
-Press `ESC` to close the application.
+Tekan tombol `ESC` untuk menutup aplikasi.
+
+## Cara Kerja
+
+Aplikasi ini menggunakan webcam untuk menangkap video secara real-time.
+
+MediaPipe akan mendeteksi titik-titik (landmark) pada tangan, lalu mengecek apakah jari telunjuk dan jari tengah terangkat, sementara jari manis dan kelingking dalam posisi turun.
+
+Jika gesture **peace sign (✌️)** terdeteksi, maka frame webcam akan langsung diberi efek blur menggunakan OpenCV.
 
 ## Tech Stack
 
@@ -40,57 +61,21 @@ Press `ESC` to close the application.
 * OpenCV
 * MediaPipe
 
-## About Me
+## Struktur Project
 
-Hi, I'm Clara 👋
+```text
+foto-kita-blur/
+│
+├── blur.py
+├── hand_landmarker.task
+├── requirements.txt
+└── README.md
+```
 
-I'm a Data Analyst, Educator, and Content Creator who enjoys sharing practical projects, AI tools, and career insights.
+## Author
 
-📷 Instagram: @claratwork
+**Ezz**
 
-I regularly post:
-
-* AI experiments
-* Python projects
-* Data Analytics tips
-* Career growth content
-
----
-
-## More From Me
-
-![Data Analytics Bootcamp](assets/bootcamp-poster.png)
-
-### Data Analytics Bootcamp for Beginners
-
-3 sessions. 1 dashboard. 1 Notion portfolio.
-
-Learn:
-
-* Data Preparation with Google Sheets
-* SQL with Google BigQuery
-* Dashboard Building with Looker Studio
-* Data Analysis with Claude AI
-
-🎁 Bonus Session
-
-Build a professional Notion portfolio that you can showcase on LinkedIn.
-
-Suitable for:
-
-* Fresh Graduates
-* University Students
-* Career Switchers
-
-📅 22, 24, 26 June
-⏰ 19:00 – 21:00 WIB
-
-🔗 Register:
-bit.ly/datawithclara
-
-📷 Instagram:
-@datawithclara
+Project Computer Vision ini dibuat untuk pembelajaran dan eksperimen menggunakan Python, OpenCV, dan MediaPipe.
 
 ---
-
-If you found this project useful, feel free to star ⭐ the repository and follow me for more projects.

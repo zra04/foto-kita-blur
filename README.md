@@ -1,7 +1,3 @@
-Berikut README kamu yang sudah dirapikan dan penjelasannya dibuat **pakai bahasa Indonesia semua**:
-
----
-
 # ✌️ Peace Blur Detector
 
 Project Computer Vision sederhana yang secara otomatis akan memberikan efek blur pada webcam ketika terdeteksi gesture tangan **peace sign (✌️)**.
